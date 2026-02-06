@@ -25,7 +25,7 @@ export function MusicPlayer({ autoPlay = false }: MusicPlayerProps) {
             setIsPlaying(false);
           });
       }, 500);
-      
+
       return () => clearTimeout(timer);
     }
   }, [autoPlay, isMounted]);
@@ -52,9 +52,7 @@ export function MusicPlayer({ autoPlay = false }: MusicPlayerProps) {
         loop
         preload="auto"
       >
-        {/* Lagu Happy Birthday versi lucu/cute */}
-        {/* User bisa ganti dengan URL lagu pilihan mereka */}
-        <source src="/src/assets/Maroon 5 - Sugar (Official Music Video)-[AudioTrimmer.com].mp3" type="audio/mpeg" />
+        <source src="/sugar.mp3" type="audio/mpeg" />
       </audio>
 
       {/* Floating Music Button */}
@@ -79,7 +77,7 @@ export function MusicPlayer({ autoPlay = false }: MusicPlayerProps) {
         ) : (
           <VolumeX className="w-7 h-7 text-white" strokeWidth={2.5} />
         )}
-        
+
         {/* Sparkle effect */}
         {isPlaying && (
           <>

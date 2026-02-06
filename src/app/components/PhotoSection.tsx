@@ -53,7 +53,7 @@ export function PhotoSection() {
           
           <div className="relative overflow-hidden rounded-3xl shadow-2xl transition-transform duration-500 hover:scale-[1.03] border-4 border-white">
             <ImageWithFallback
-              src="/src/assets/mutiw.jpeg"
+              src="/public/mutiw.jpeg"
               alt="Mutiara Assyfa"
               className="w-full aspect-[3/4] object-cover"
             />
